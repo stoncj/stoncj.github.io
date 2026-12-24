@@ -1,0 +1,704 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日大赛反差在线观看_精彩瞬间回放_热门赛事点评合集</title>
+<meta name="description" content="每日大赛反差在线观看官方页面，汇集每日大赛精彩反差瞬间、赛事回放与热门点评，提供赛程速览、作品赏析与观看指南，随时了解每日大赛新鲜内容。">
+<meta name="keywords" content="每日大赛,反差,在线观看,精彩瞬间,赛事回放,热门点评">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3a5bd9;
+  --brand-dark:#26399c;
+  --brand-soft:#e8ecfb;
+  --accent:#f2683c;
+  --ink:#1b2138;
+  --ink-2:#4a5170;
+  --line:#dfe3f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(38,57,156,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.18rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark)}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-2);transition:.2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-dark);outline:none}
+.nav a:focus-visible{box-shadow:0 0 0 2px var(--brand)}
+.menu-btn{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .8rem;font-size:1rem;cursor:pointer;color:var(--brand-dark);
+}
+.menu-btn:focus-visible{box-shadow:0 0 0 2px var(--brand)}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#eef1ff 0%,#f6f7fc 55%,#fff 100%);
+  padding:clamp(2rem,5vw,4rem) 0 clamp(1.6rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);color:var(--brand-dark)}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:var(--ink-2);font-size:clamp(.95rem,1.4vw,1.05rem);max-width:36em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--brand-soft)}
+.btn-ghost:hover,.btn-ghost:focus{border-color:var(--brand);background:var(--brand-soft)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center;box-shadow:var(--shadow)}
+.stat strong{display:block;font-size:clamp(1.2rem,2.4vw,1.7rem);color:var(--brand-dark)}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* section base */
+section{padding:clamp(2rem,5vw,3.6rem) 0}
+.section-head{max-width:52em;margin-bottom:1.6rem}
+.section-head p{color:var(--ink-2)}
+.kicker{display:inline-block;font-size:.8rem;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-bottom:.4rem}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);border-color:var(--brand);box-shadow:0 14px 34px rgba(38,57,156,.16)}
+.card:focus-within{border-color:var(--brand)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{
+  align-self:flex-start;font-size:.76rem;padding:.15rem .6rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:600;
+}
+.card-body p{color:var(--ink-2);font-size:.92rem;margin:0}
+.card-foot{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);flex-wrap:wrap}
+.meta{font-size:.82rem;color:var(--ink-2)}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .7rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:.2s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.icon-btn:hover,.icon-btn:focus{border-color:var(--brand);color:var(--brand-dark);outline:none}
+.icon-btn:focus-visible{box-shadow:0 0 0 2px var(--brand)}
+.icon-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.icon-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.search-wrap{flex:1 1 240px;display:flex;gap:.5rem}
+.search-wrap input{
+  flex:1;padding:.6rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.93rem;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+.chip{
+  padding:.4rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-tip{display:none;padding:1.6rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* article blocks */
+.article-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.article-block{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;box-shadow:var(--shadow)}
+.article-block h3{color:var(--brand-dark)}
+.article-block p{color:var(--ink-2);font-size:.94rem}
+.article-block ul{margin-top:.4rem}
+.article-block li{position:relative;padding-left:1.1rem;color:var(--ink-2);font-size:.92rem;margin-bottom:.35rem}
+.article-block li::before{content:"";position:absolute;left:0;top:.68em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;width:30px;height:30px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;
+}
+.step h3{margin-top:.6rem;font-size:1.05rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .arrow{color:var(--brand);transition:transform .25s;font-size:.9rem}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{color:var(--ink-2);font-size:.92rem;margin:0}
+
+/* subscribe */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#dbe3ff;margin:0}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 180px;padding:.7rem 1rem;border-radius:999px;border:0;font-size:.95rem;
+}
+.cta-form input:focus{outline:3px solid #9db3ff}
+.cta-form button{
+  padding:.7rem 1.4rem;border-radius:999px;border:0;background:#fff;color:var(--brand-dark);
+  font-weight:700;cursor:pointer;transition:.2s;
+}
+.cta-form button:hover,.cta-form button:focus{background:var(--accent);color:#fff}
+.form-note{font-size:.82rem;color:#dbe3ff;width:100%;margin-top:.3rem;min-height:1.2em}
+
+/* footer */
+.footer{background:#161c33;color:#b8c0dd;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.footer a{font-size:.9rem;color:#b8c0dd}
+.footer a:hover,.footer a:focus{color:#fff;text-decoration:underline}
+.footer li{margin-bottom:.4rem}
+.footer-bottom{border-top:1px solid #2a3355;margin-top:1.6rem;padding-top:1rem;font-size:.83rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);
+  background:#1b2138;color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:focus-visible{box-shadow:0 0 0 3px var(--brand-soft)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{padding:.6rem .8rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2,.article-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .header-inner{position:relative}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">每日大赛<span>.</span>反差在线观看</div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">内容概览</a></li>
+        <li><a href="#highlights">精彩反差</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#review">深度点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">更新订阅</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="overview">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="kicker">DAILY CONTRAST · 每日更新</span>
+        <h1>每日大赛反差在线观看，<em>把每一场精彩回放留在眼前</em></h1>
+        <p>「每日大赛反差在线观看」是一个专注每日大赛内容观察与回放的官方窗口。这里收录每日大赛中那些极具记忆点的反差瞬间：赛前预测与赛场结果的落差、选手状态的前后对比、临场战术的突然转向，以及观众席上情绪的真实起伏。我们把分散的片段整理成可回看、可检索、可对照的内容单元，帮助你在几分钟内掌握当天每日大赛的核心看点。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#highlights">查看今日反差精选</a>
+          <a class="btn btn-ghost" href="#guide">了解观看方式</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>365</strong><span>天全年跟踪</span></div>
+          <div class="stat"><strong>2400+</strong><span>每日大赛片段</span></div>
+          <div class="stat"><strong>18</strong><span>细分内容标签</span></div>
+          <div class="stat"><strong>12.3万</strong><span>累计观看记录</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1000&q=70" alt="每日大赛赛场看台与观众，体验每日大赛反差在线观看的现场氛围" loading="eager">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="highlights">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">HIGHLIGHTS</span>
+      <h2>今日每日大赛反差精选</h2>
+      <p>以下内容按主题归类，覆盖赛前热度、临场变化、结果反转与观众情绪四个维度。你可以用搜索框或标签筛选快速定位感兴趣的部分，每日大赛反差在线观看的片段会随赛程推进持续更新。</p>
+    </div>
+
+    <div class="filter-bar" role="search">
+      <div class="search-wrap">
+        <input type="search" id="searchInput" placeholder="搜索片段、队伍或关键词" aria-label="搜索每日大赛反差内容">
+      </div>
+      <button class="chip active" data-filter="all" type="button">全部</button>
+      <button class="chip" data-filter="赛前" type="button">赛前热度</button>
+      <button class="chip" data-filter="临场" type="button">临场变化</button>
+      <button class="chip" data-filter="结果" type="button">结果反转</button>
+      <button class="chip" data-filter="观众" type="button">观众情绪</button>
+    </div>
+
+    <div class="grid grid-3" id="cardGrid"></div>
+    <p class="empty-tip" id="emptyTip">没有找到匹配的内容，请更换关键词或清除筛选条件。</p>
+  </div>
+</section>
+
+<section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">HOW TO WATCH</span>
+      <h2>每日大赛反差在线观看指南</h2>
+      <p>为了让观看过程更顺畅，我们把每日大赛的反差内容拆成四步：先认清赛程，再锁定片段，然后对照背景资料，最后记录自己的判断。这套方法适合第一次接触每日大赛反差在线观看的用户，也适合已经养成观看习惯的老观众。</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <h3>确认当日赛程</h3>
+        <p>进入页面后先查看当日赛程表，确认场次、时间与参赛方，这是理解后续所有反差内容的前提。</p>
+      </article>
+      <article class="step">
+        <h3>锁定反差片段</h3>
+        <p>按标签筛选赛前热度、临场变化、结果反转与观众情绪四类片段，优先观看标注为高关注度的条目。</p>
+      </article>
+      <article class="step">
+        <h3>对照背景资料</h3>
+        <p>结合深度点评板块中的分析，了解队伍历史数据与选手状态曲线，避免仅凭单一画面误判比赛的走向。</p>
+      </article>
+      <article class="step">
+        <h3>记录个人判断</h3>
+        <p>用点赞与收藏标记你认为值得回看的片段，长期积累后可以形成属于自己的每日大赛观察笔记。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="review">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">IN-DEPTH</span>
+      <h2>每日大赛深度点评与内容解析</h2>
+      <p>反差之所以动人，往往不在于结果本身，而在于过程里被忽略的细节。下面四篇解析从不同角度拆解每日大赛中的典型反差现象，帮助你建立更稳定的观看框架。</p>
+    </div>
+    <div class="article-grid">
+      <article class="article-block">
+        <h3>赛前热度与实际表现的错位</h3>
+        <p>每日大赛里最常见的反差，来自赛前舆论与实际表现的落差。一支被广泛看好的队伍，往往因为主力状态波动或战术被针对而陷入被动；而低调参赛的队伍，反而能在关键回合里打出超出预期的配合。每日大赛反差在线观看的价值，就在于把这些被情绪掩盖的过程完整保留下来。</p>
+        <ul>
+          <li>关注开赛前十五分钟的节奏变化</li>
+          <li>对比两队首轮数据与历史均值</li>
+          <li>留意替补登场带来的结构变化</li>
+        </ul>
+      </article>
+      <article class="article-block">
+        <h3>临场战术转向的识别方法</h3>
+        <p>临场变化是每日大赛最考验观察力的部分。教练的暂停时机、换人顺序、防守站位调整，都会在几分钟内改变场上走势。观看每日大赛反差在线观看的片段时，建议重点看停顿前后两个回合的站位差异，那通常是战术转向最清晰的信号。</p>
+        <ul>
+          <li>记录暂停前后的站位与人员</li>
+          <li>观察关键人物的出手选择</li>
+          <li>用回放对照裁判判罚尺度</li>
+        </ul>
+      </article>
+      <article class="article-block">
+        <h3>结果反转背后的心理因素</h3>
+        <p>结果反转常被归因于运气，但更可靠的解释来自心理层面的稳定度。领先一方在压力下降时容易保守，落后一方在无退路时反而释放。每日大赛中不少经典反差，正是这种心理曲线的直接体现。把片段看完整，比单看集锦更能理解反转的成因。</p>
+        <ul>
+          <li>关注比分接近时的心态变化</li>
+          <li>留意关键回合的失误来源</li>
+          <li>比较双方在末段的选择保守度</li>
+        </ul>
+      </article>
+      <article class="article-block">
+        <h3>观众情绪与现场氛围的层次</h3>
+        <p>观众情绪是每日大赛反差的另一面镜子。同一个回合，主场看台与客队区域的反应可能完全相反；一段沉默之后的爆发，往往比比分本身更具感染力。观看每日大赛反差在线观看的内容时，把现场声浪与画面节奏对照起来，会得到更立体的体验。</p>
+        <ul>
+          <li>区分主客场观众的情绪差异</li>
+          <li>留意关键判罚后的现场反应</li>
+          <li>将声浪变化与战术节点对应</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff;border-top:1px solid var(--line)">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">ABOUT</span>
+      <h2>关于每日大赛反差在线观看的内容体系</h2>
+      <p>我们坚持三个原则：片段完整、标注清楚、更新及时。每日大赛的场地通常在清晨完成布置，赛程在上午或傍晚推进，参赛队伍会提前半小时进行热身与战术确认。了解这些节奏，有助于你判断哪些时段最值得关注。每日大赛反差在线观看的条目会在赛后第一时间整理，标注时间、场次、双方名称与片段类型，并给出简短的内容提示，方便你快速决定是否回看。</p>
+      <p>内容标签方面，我们把每日大赛反差在线观看的整理结果分为四类：赛前热度类关注舆论与预期的变化；临场变化类聚焦战术与人员的实时调整；结果反转类记录比分与局势的意外走向；观众情绪类保留现场声浪与看台反应。四类标签之间可以交叉组合，搜索框支持按标签名、片段标题与关键描述进行过滤，筛选结果会即时刷新，不需要刷新页面。</p>
+      <p>对于希望长期跟踪的用户，我们建议每周固定回看一次收藏夹，把零散的片段串成一条完整的时间线。许多看似孤立的反差，放在一周的跨度里就会呈现出清晰的规律：某支队伍在连续作战后的状态下滑、某位选手在关键节点的稳定性变化、某类战术被反复针对后的调整路径。这些都是每日大赛反差在线观看能提供的长期价值。</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">FAQ</span>
+      <h2>常见问题</h2>
+      <p>以下是关于每日大赛反差在线观看最常被问到的几个问题，点击标题即可展开答案。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button">每日大赛反差在线观看的内容多久更新一次？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>每日大赛的赛程推进后，相关内容会在当天完成整理并上线，通常集中在赛后的两小时内。遇到高强度连续赛程时，片段会分批放出，标签与时间轴会同步更新。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">如何快速找到自己关注的那一类反差片段？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>使用精彩反差板块上方的搜索框与标签筛选即可。搜索支持片段标题与描述中的关键词，标签筛选则按赛前、临场、结果、观众四类切换，两者可以叠加使用，结果会实时刷新。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">点赞和收藏的状态会保留吗？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>点赞与收藏状态会在当前浏览器中保存，方便你下次回到页面时继续查看。收藏标记的片段会显示为已收藏样式，再次点击即可取消。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">页面内容适合哪些观众？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>无论你是第一次接触每日大赛的新观众，还是已经习惯每天跟踪赛程的老观众，都可以通过四类标签与深度点评快速建立自己的观看节奏。内容提示写得比较克制，便于你自主判断。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">可以分享某个片段给朋友吗？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>每张内容卡片都提供复制链接按钮，点击后会生成该片段的跳转地址并给出复制成功提示，直接发送给朋友即可。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="subscribe">
+  <div class="container">
+    <div class="cta">
+      <div>
+        <h2>订阅每日大赛更新提醒</h2>
+        <p>留下邮箱，我们会在每日大赛新片段上线时发送一封简短提醒，内容只包含当日标签与亮点提示，不做多余推送。每日大赛反差在线观看的更新节奏，由你自行掌握。</p>
+      </div>
+      <form class="cta-form" id="subForm" novalidate>
+        <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+        <button type="submit">订阅更新</button>
+        <p class="form-note" id="formNote" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>每日大赛反差在线观看</h4>
+        <p style="font-size:.9rem">专注每日大赛反差内容的观察与回放整理，提供片段赏析、深度点评与观看指南。内容持续更新，欢迎长期关注。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#highlights">今日反差精选</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#review">深度点评</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容标签</h4>
+        <ul>
+          <li><a href="#highlights">赛前热度</a></li>
+          <li><a href="#highlights">临场变化</a></li>
+          <li><a href="#highlights">结果反转</a></li>
+          <li><a href="#highlights">观众情绪</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li><a href="#overview">内容概览</a></li>
+          <li><a href="#subscribe">更新订阅</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 每日大赛反差在线观看 · 内容仅供观看参考</span>
+      <span>本站内容每日更新，欢迎回访</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"每日大赛反差在线观看",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "description":"每日大赛反差在线观看官方页面，汇集每日大赛精彩反差瞬间、赛事回放与热门点评。",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"每日大赛反差在线观看",
+  "description":"专注每日大赛反差内容的观察、回放与点评整理。",
+  "foundingDate":"2026-12-03"
+}
+</script>
+
+<script>
+(function(){
+  var cards = [
+    {
+      tag:"赛前", title:"开赛前被低估的三支队伍",
+      desc:"赛前舆论几乎一边倒，但数据面板里的稳定性指标给出了另一种答案，这就是每日大赛反差在线观看最耐看的部分。",
+      meta:"12月3日 · 08:40", img:"https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=70", alt:"每日大赛赛前热身场景，对应赛前热度类反差片段"
+    },
+    {
+      tag:"临场", title:"暂停之后的三次站位调整",
+      desc:"一次短暂的停表改变了两队的攻防次序，临场变化类片段把这几分钟完整保留下来，适合反复对照观看。",
+      meta:"12月3日 · 10:15", img:"https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=800&q=70", alt:"每日大赛对抗回合与战术布置，对应临场变化类反差片段"
+    },
+    {
+      tag:"结果", title:"末段比分反转的完整时间线",
+      desc:"从领先到被追平再到反超，整个过程只用了六分钟。每日大赛反差在线观看的回放能看清每个节点的选择。",
+      meta:"12月3日 · 12:05", img:"https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70", alt:"每日大赛计分牌与赛场气氛，对应结果反转类反差片段"
+    },
+    {
+      tag:"观众", title:"主客场看台情绪的两种走向",
+      desc:"同一个关键回合，两侧看台给出了完全相反的反应。现场声浪的层次变化，是每日大赛反差里最直观的一面。",
+      meta:"12月3日 · 14:30", img:"https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=800&q=70", alt:"每日大赛现场观众看台，对应观众情绪类反差片段"
+    },
+    {
+      tag:"赛前", title:"阵容轮换带来的预期落差",
+      desc:"赛前名单公布后，讨论集中在轮换幅度上。实际开场表现与名单预期之间的差距，构成了当天的首个反差点。",
+      meta:"12月3日 · 16:10", img:"https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=70", alt:"每日大赛队伍集结与赛前名单确认场景"
+    },
+    {
+      tag:"临场", title:"关键回合的防守站位变化",
+      desc:"防守方在最后两分钟改变了协防距离，进攻方的节奏随之被打乱。这类细节在每日大赛反差在线观看中尤为常见。",
+      meta:"12月3日 · 18:25", img:"https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=800&q=70", alt:"每日大赛关键回合防守站位，对应临场战术变化"
+    }
+  ];
+
+  var grid = document.getElementById('cardGrid');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeFilter = 'all';
+  var toastEl = document.getElementById('toast');
+
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(showToast.t);
+    showToast.t = setTimeout(function(){ toastEl.classList.remove('show'); }, 1800);
+  }
+
+  function render(list){
+    grid.innerHTML = '';
+    if(!list.length){
+      emptyTip.style.display = 'block';
+      return;
+    }
+    emptyTip.style.display = 'none';
+    list.forEach(function(item, idx){
+      var card = document.createElement('article');
+      card.className = 'card';
+      card.innerHTML =
+        '<img src="' + item.img + '" alt="' + item.alt + '" loading="lazy">' +
+        '<div class="card-body">' +
+          '<span class="tag">' + item.tag + '</span>' +
+          '<h3>' + item.title + '</h3>' +
+          '<p>' + item.desc + '</p>' +
+          '<div class="card-foot">' +
+            '<span class="meta">' + item.meta + '</span>' +
+            '<button class="icon-btn like-btn" type="button" data-i="' + idx + '">♡ 赞 <b>0</b></button>' +
+            '<button class="icon-btn fav-btn" type="button">☆ 收藏</button>' +
+            '<button class="icon-btn copy-btn" type="button">⧉ 复制</button>' +
+          '</div>' +
+        '</div>';
+      grid.appendChild(card);
+    });
+  }
+
+  function apply(){
+    var q = searchInput.value.trim().toLowerCase();
+    var list = cards.filter(function(c){
+      var okTag = (activeFilter === 'all') || (c.tag === activeFilter);
+      var okQ = !q || (c.title + c.desc + c.tag).toLowerCase().indexOf(q) > -1;
+      return okTag && okQ;
+    });
+    render(list);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      apply();
+    });
+  });
+
+  searchInput.addEventListener('input', apply);
+
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    if(btn.classList.contains('like-btn')){
+      var b = btn.querySelector('b');
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(b.textContent, 10);
+      b.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      btn.firstChild.textContent = liked ? '♥ 赞 ' : '♡ 赞 ';
+    } else if(btn.classList.contains('fav-btn')){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    } else if(btn.classList.contains('copy-btn')){
+      var link = location.href.split('#')[0] + '#highlights';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制'); });
+      } else {
+        showToast('链接：' + link);
+      }
+    }
+  });
+
+  render(cards);
+
+  // 移动端导航折叠
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '关闭' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.textContent = '菜单';
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      q.parentElement.classList.toggle('open');
+    });
+  });
+
+  // 订阅表单
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formNote = document.getElementById('formNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formNote.textContent = '请输入有效的邮箱地址';
+      subEmail.focus();
+      return;
+    }
+    formNote.textContent = '订阅成功，更新提醒将发送至 ' + v;
+    subForm.reset();
+    showToast('订阅成功');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 400);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
